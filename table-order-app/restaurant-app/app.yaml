@@ -1,0 +1,24 @@
+kind: wasmer.io/App.v0
+
+# Your Wasmer username or namespace (shown by `wasmer whoami`).
+owner: your-wasmer-username
+
+# Change this to something unique, e.g. yourname-table-order
+name: table-order-app
+
+# Deploy the package in this directory (package.json + server.js).
+package: .
+
+# Mount a persistent volume so menu.json and orders.json survive
+# restarts and redeploys. The server reads/writes them under DATA_DIR
+# (set below to match this mount path).
+volumes:
+  - name: data
+    mount: /data
+
+env:
+  DATA_DIR: /data
+  # Change this to your own password, then redeploy with `wasmer deploy`.
+  # Setting it here (rather than leaving the code default) keeps the
+  # real password out of your source code.
+  ADMIN_PASSWORD: "SUN330JY"

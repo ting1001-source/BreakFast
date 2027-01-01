@@ -1,0 +1,13 @@
+{
+  "name": "table-order-app",
+  "version": "1.0.0",
+  "description": "Table ordering app with an admin panel, backed by a JSON file store on a persistent volume.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
